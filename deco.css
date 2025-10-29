@@ -1,0 +1,137 @@
+@font-face {
+  font-family: "Cuadrada";        /*Se usa para darle nombre a la fuente y usarlo en css */
+  src: url("/fount/Kalufira.otf") format("truetype");  /* Ruta y tipo */
+}
+@keyframes mover { /*para logos*/
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+h1 {
+  animation: mover 2s infinite;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: url('https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExazM1bHo5OXc0MzFmMTFuYnF0cWR2dXJ2MDhjM253eWgxNnVzNGs4cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/JTzUsIQZUT978QvE7T/giphy.gif') no-repeat center center fixed;
+  background-size: cover; /* ocupa toda la pantalla */
+  font-family: Arial, sans-serif;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4); /* oscurece ligeramente el fondo */
+  z-index: -1; /* detrás de todo el contenido */
+}
+
+
+
+.dost{
+    text-align: center;
+    font-family: "Cuadrada" ;
+    color: #FF2800;
+    background-color: #F4CB95;
+    padding: 10px;
+    width: fit-content;
+    height: fit-content;
+    margin: 0 auto;
+    border: #FF2800 solid 5px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px #470B00;
+}
+.img{
+    width: fit-content;
+    height: fit-content;
+    background-color: whitesmoke;
+    border: #470B00 solid 5px;
+    border-radius: 30px;
+    margin: 0 auto;
+    margin-top: 20px;
+    box-shadow: 0 0 10px#470B00;
+}
+.title{
+  height:auto;
+  font-family: "Cuadrada" ;
+  color: #FF2800;
+  background-color: #F4CB95;
+  padding: 3px;
+  margin: 20px;
+  border: #FF2800 solid 5px;
+  border-radius: 20px;
+  font-weight: 200;
+  box-shadow: 0 0 10px #470B00;
+  display: inline-block;
+  
+}
+.parrafo{
+  font-size: 30px;
+  width: fit-content;      
+  max-width: 90%;           
+  padding: 10px;
+  text-align: left;   
+  border: #470B00 solid 5px;   
+  border-radius: 20px;  
+  margin: 50px;
+  background-color: whitesmoke;
+  box-shadow: 0 0 10px #470B00;
+}
+
+.tab{
+  font-size: 30px;
+  margin: 40px auto;
+  border-collapse: collapse;
+  width: 80%;
+
+}
+.Video {
+  text-align: center; /* centra todo el contenido inline dentro del div */
+  margin: 30px auto;  /* separa del resto de contenido y centra horizontalmente */
+  border:#FF2800 solid 10px;
+  width: 560px;
+  height: 360px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px #470B00;
+}
+
+.Video iframe {
+  width: 100%;        /* ancho responsivo */
+  max-width: 560px;   /* máximo ancho */
+  height: 360px;       /* mantiene proporción */
+  display: inline-block; /* respeta el centrado del div */
+}
+
+
+th,td{
+  border: 1px solid black;
+  padding: 10px;
+  text-align: center;
+  background: whitesmoke;
+
+}
+th{
+  background: #F4CB95;
+
+}
+.ft {
+  text-align: center; /* centra el contenido */
+  padding: 5px;
+}
+
+.ft a img {
+  border: 3px solid black; /* borde del icono */
+  border-radius: 20px;     /* bordes redondeados */
+  display: inline-block;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.ft img:hover {
+  transform: scale(1.2) rotate(10deg);
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.5);
+}
